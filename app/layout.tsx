@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Prince Gola — Senior Software Engineer",
   description:
-    "Senior Backend Engineer building scalable distributed systems. 50% cost reduction, 70% performance gains, 100K+ users across 300+ enterprises.",
+    "Senior Backend Engineer building scalable distributed systems. 50% cost reduction, 70% performance gains, 1M+ users across 300+ enterprises.",
   keywords: [
     "Senior Software Engineer",
     "Backend Engineer",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Prince Gola — Senior Software Engineer",
     description:
-      "Backend & Distributed Systems · 5.5+ yrs · 100K+ users · 300+ enterprise customers · 50% infra cost reduced · 70% performance gained",
+      "Backend & Distributed Systems · 5.5+ yrs · 1M+ users · 300+ enterprise customers · 50% infra cost reduced · 70% performance gained",
     type: "website",
     locale: "en_US",
   },
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Prince Gola — Senior Software Engineer",
     description:
-      "Backend & Distributed Systems · 5.5+ yrs · 100K+ users · 300+ enterprise customers",
+      "Backend & Distributed Systems · 5.5+ yrs · 1M+ users · 300+ enterprise customers",
   },
   robots: { index: true, follow: true },
 };

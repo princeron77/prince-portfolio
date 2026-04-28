@@ -28,10 +28,10 @@ export const hero = {
     "platforms.",
   ],
   subtext:
-    "I design and ship distributed systems that handle real-world scale — delivering 70% performance gains, 50% infrastructure cost reduction, and platforms serving 100K+ users across 300+ enterprises.",
+    "I design and ship distributed systems that handle real-world scale — delivering 70% performance gains, 50% infrastructure cost reduction, and platforms serving 1M+ users across 300+ enterprises.",
   stats: [
     { value: "5.5+", label: "years" },
-    { value: "100K+", label: "MAU" },
+    { value: "1M+", label: "MAU" },
     { value: "300+", label: "enterprises" },
     { value: "200K", label: "RPM sustained" },
     { value: "50%", label: "cost ↓" },
@@ -42,7 +42,7 @@ export const hero = {
 export const about = [
   "I build backend systems where correctness, cost, and scale all matter at the same time.",
   "My work sits at the intersection of distributed systems, identity, and cloud infrastructure — the kind of platforms enterprises run their business on.",
-  "For 3+ years I've owned features on a US-headquartered SaaS platform serving 300+ global enterprises across US, EMEA, and APAC — cutting infra cost by 50%, improving performance by 70%, and keeping 100K+ users online 24/7.",
+  "For 3+ years I've owned features on a US-headquartered SaaS platform serving 300+ global enterprises across US, EMEA, and APAC — cutting infra cost by 50%, improving performance by 70%, and keeping 1M+ users online 24/7.",
   "I've shipped enterprise SSO across 5+ identity providers, migrated caching tiers running at 200K RPM, and architected shared services adopted by 60% of our microservices.",
   "Senior isn't a title to me — it's how you think about trade-offs.",
 ];
@@ -67,8 +67,8 @@ export const work: CaseStudy[] = [
       "Architected a multi-tenant SSO + SLO system using SAML with automated real-time provisioning; designed a reusable provisioning layer that absorbs new HRIS connectors without custom integration work.",
     stack: ["Node.js", "TypeScript", "SAML", "OAuth 2.0", "AWS", "PostgreSQL"],
     outcome:
-      "Deployed across 100K+ monthly active users; eliminated custom engineering work for every new HRIS connector (Merge.dev, Workday, OneLogin).",
-    highlight: "100K+ MAU",
+      "Deployed across 1M+ monthly active users; eliminated custom engineering work for every new HRIS connector (Merge.dev, Workday, OneLogin).",
+    highlight: "1M+ MAU",
   },
   {
     index: "02",
@@ -103,7 +103,7 @@ export const work: CaseStudy[] = [
       "Rewrote Elasticsearch queries with scan-based traversal and optimized composite indexing; tuned the hot path for high-cardinality tenant data.",
     stack: ["Elasticsearch", "Node.js", "PostgreSQL"],
     outcome:
-      "p99 latency dropped from 1s → 300ms — a 70% reduction. SLA buffer restored across 100K+ users.",
+      "p99 latency dropped from 1s → 300ms — a 70% reduction. SLA buffer restored across 1M+ users.",
     highlight: "1s → 300ms",
   },
   {
@@ -148,7 +148,7 @@ export const experience: Role[] = [
     meta: "US SaaS product company · Redwood City, CA",
     period: "Aug 2022 — Sep 2025",
     bullets: [
-      "Architected enterprise-grade SSO & SLO using SAML with real-time provisioning across 5+ IdPs (Google, Azure AD, Okta, UKG Pro, OneLogin) for 100K+ MAU.",
+      "Architected enterprise-grade SSO & SLO using SAML with real-time provisioning across 5+ IdPs (Google, Azure AD, Okta, UKG Pro, OneLogin) for 1M+ MAU.",
       "Shipped production integrations with Merge.dev, Workday, and OneLogin; built a reusable provisioning layer that eliminated custom work per HRIS connector.",
       "Collaborated with US-based product, design, and engineering teams across time zones on enterprise SaaS features.",
       "Prototyped AI-powered visual search using AWS Rekognition at an internal hackathon.",

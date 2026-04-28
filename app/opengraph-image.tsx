@@ -90,7 +90,7 @@ export default async function Image() {
               lineHeight: 1.4,
             }}
           >
-            5.5+ yrs · 100K+ users · 300+ enterprises · 50% cost ↓ · 70% perf ↑
+            5.5+ yrs · 1M+ users · 300+ enterprises · 50% cost ↓ · 70% perf ↑
           </div>
         </div>
 
